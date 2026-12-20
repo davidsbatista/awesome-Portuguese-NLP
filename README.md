@@ -22,3 +22,13 @@ Notes: Easy to use but the accuracy is not the best, speciall for Named Entity R
 Notes: still only tried the Pos-tagging, seems very accurate and fast.
 
 ---
+
+[yoio](https://github.com/bitchballout/yoio-bot)
+
+* Conversational Brazilian Portuguese
+* Rule-based response generation (YIO-3 engine, no AI or language model)
+* Learns words and structures from conversation
+
+Notes: Open-source (MIT) Android chatbot app, not a library. Website: https://yoio.is-a.bot
+
+---
